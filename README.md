@@ -1,8 +1,8 @@
-# 🎨 Portfolio — Thomas Walquan
+# Bonjour, moi c'est Thomas
 
 > **Master UX/UI** · Identité visuelle · Web Design · Prototypage · Design Print
 
-🌐 **Site en ligne :** [thomaswalquan.com](https://www.thomaswalquan.com/)
+🌐 **Mon portfolio** [thomaswalquan.com](https://www.thomaswalquan.com/)
 
 ---
 
