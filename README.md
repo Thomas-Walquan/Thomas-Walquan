@@ -42,12 +42,10 @@ Passionné par le design d'interface, le design utilisateur et le développement
 
 ### 📁 Portfolio
 
-- 🌐 **Portfolio** : retrouve mes projets sur [thomaswalquan.com](https://www.thomaswalquan.com)
+- 🌐 **Portfolio** : retrouvez mes projets sur [thomaswalquan.com](https://www.thomaswalquan.com)
 
 ---
 
 ### 🌐 Me contacter
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-thomaswalquan.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.thomaswalquan.com)
 
 📫 Contact : **thomaswalquan@gmail.com**
