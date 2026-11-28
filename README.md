@@ -2,7 +2,7 @@
 
 # 👋 Salut ! Moi c'est Thomas
 
-**Étudiant en 1ère année de Master UX/UI à l'ECV Lille, en alternance** 🚀
+**Alternant en 1ère année de Master UX/UI à l'ECV Lille** 🎨
 
 Passionné par le design d'interface, le design utilisateur et le développement web.
 
@@ -10,9 +10,9 @@ Passionné par le design d'interface, le design utilisateur et le développement
 
 ---
 
-### 👨‍🎨 À propos de moi
+### 👨‍💻 À propos de moi
 
-- 🎓 Étudiant en alternance à l'**ECV Lille**, je conçois des interfaces et des expériences utilisateur centrées sur les besoins des utilisateurs.
+- 🎓 Étudiant en alternance à **l'ECV Lille**, je me forme à concevoir des interfaces et des expériences utilisateur centrées sur les besoins réels.
 - 🌱 Actuellement, je renforce mes compétences en design d'interface et en développement web.
 - 🎯 **Loisirs & Intérêts :** Skate, batterie électronique et acoustique, illustration numérique.
 
@@ -20,18 +20,19 @@ Passionné par le design d'interface, le design utilisateur et le développement
 
 ### 🛠️ Compétences & Outils
 
-**🎨 Design**
+**🎨 Design & Création**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Adobe InDesign](https://img.shields.io/badge/Adobe_InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Adobe InDesign](https://img.shields.io/badge/InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white)
 
-**🎬 Vidéo**
+**🎬 Montage vidéo**
 
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white)
 
-**💻 Web**
+**💻 Développement web**
 
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
@@ -40,13 +41,12 @@ Passionné par le design d'interface, le design utilisateur et le développement
 
 ### 📁 Portfolio
 
-- 🌐 **Portfolio** : retrouve mes projets et réalisations sur mon site personnel ([voir le portfolio](https://www.thomaswalquan.com))
+- 🌐 **Portfolio** : retrouve mes projets sur [thomaswalquan.com](https://www.thomaswalquan.com)
 
 ---
 
 ### 🌐 Me contacter
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-thomaswalquan.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.thomaswalquan.com)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thomaswalquan@gmail.com)
 
 📫 Contact : **thomaswalquan@gmail.com**
